@@ -10,7 +10,7 @@
   "dependencies": {
     "fastify": "^5.2.1",
     "@fastify/cors": "^10.0.2",
-    "uuid": "^11.1.0",
+    "uuid": "^14.0.1",
     "@google/generative-ai": "^0.24.0"
   }
 }
