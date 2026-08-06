@@ -190,17 +190,25 @@ MVP 后端将会话保存在内存中，重启即遗忘。`DELETE /v1/auth/wipe`
 
 ---
 
-## 参与贡献
+## 这是一个只读仓库
 
-欢迎提交 Issue 与 Pull Request——请先阅读 [CONTRIBUTING.zh-CN.md](CONTRIBUTING.zh-CN.md)
-与[行为准则](CODE_OF_CONDUCT.md)。若要报告安全问题，请按 [SECURITY.md](SECURITY.md)
-的流程处理，不要公开提 Issue。
+本仓库作为**参考资料发布，而非协作项目**。代码供阅读、研究、fork 与二次开发，
+但由个人维护，不接受外部贡献。
+
+- **Issue 已关闭**，本项目没有缺陷跟踪。
+- **Pull Request 不会被评审或合并。** GitHub 不允许公开仓库拒绝 PR，
+  因此你可以提交，但它会被直接关闭。
+- **欢迎 Fork。** MIT 许可已赋予你所需的全部权利，
+  沿着自己的方向发展这份代码——这才是本项目期望被使用的方式。
+
+唯一的例外：若你发现**安全漏洞**，请按 [SECURITY.md](SECURITY.md) 的流程私下报告，
+这类报告一定会被阅读。
 
 ---
 
 ## 许可证
 
-[MIT](LICENSE) © Ink Realm contributors.
+[MIT](LICENSE) © Marcoye12138.
 
 语料库中的古籍原文（《道德经》《金刚经》《孙子兵法》及唐宋诗词）属公有领域；
 其英文译写、禅意解读与全部代码适用上述 MIT 许可。本仓库引用但未分发的第三方媒体

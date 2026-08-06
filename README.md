@@ -205,17 +205,26 @@ privacy policy and restrict `/stats` at the reverse proxy, or drop the `ip` fiel
 
 ---
 
-## Contributing
+## A read-only repository
 
-Issues and pull requests are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md) and the
-[Code of Conduct](CODE_OF_CONDUCT.md). To report a security problem, please follow
-[SECURITY.md](SECURITY.md) rather than opening a public issue.
+This repository is published as a **reference, not a collaborative project**. The code
+is here to read, study, fork, and build on — but it is maintained by one person, and
+outside contributions are not accepted.
+
+- **Issues are disabled.** There is no bug tracker.
+- **Pull requests will not be reviewed or merged.** GitHub does not allow a public
+  repository to refuse them, so you can open one, but it will be closed unread.
+- **Forking is welcome.** The MIT licence gives you everything you need to take this
+  code in your own direction. That is the intended way to build on it.
+
+The one exception: if you find a **security vulnerability**, please report it privately
+following [SECURITY.md](SECURITY.md). That will be read.
 
 ---
 
 ## License
 
-[MIT](LICENSE) © Ink Realm contributors.
+[MIT](LICENSE) © Marcoye12138.
 
 The classical quotations in the corpus (*Dao De Jing*, *Diamond Sutra*, *The Art of
 War*, Tang and Song poetry) are public-domain source texts; the English renderings,
