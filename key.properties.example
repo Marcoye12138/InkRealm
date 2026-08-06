@@ -1,0 +1,18 @@
+# Android 发布签名配置示例 / Android release signing example
+#
+# 复制为仓库根目录的 key.properties 后填入你自己的密钥库信息。
+# key.properties 与 *.jks / *.keystore 均已被 .gitignore 忽略，切勿提交。
+#
+# Copy to key.properties at the repo root and fill in your own keystore details.
+# key.properties and *.jks / *.keystore are git-ignored — never commit them.
+#
+# 下列取值为随机占位符 / The values below are randomized placeholders.
+#
+# 生成密钥库 / Generate a keystore:
+#   keytool -genkey -v -keystore ~/ink-realm-release.jks \
+#           -keyalg RSA -keysize 2048 -validity 10000 -alias ink-realm
+
+storePassword=chAngeMe_R4nd0m_Store_Pw
+keyPassword=chAngeMe_R4nd0m_Key_Pw
+keyAlias=ink-realm
+storeFile=/absolute/path/to/your/ink-realm-release.jks

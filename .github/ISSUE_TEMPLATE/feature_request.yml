@@ -1,0 +1,80 @@
+name: Feature request · 功能建议
+description: Suggest an idea for Ink Realm / 为墨界提出新想法
+title: "[Feature] "
+labels: ["enhancement", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before suggesting a feature, please read the product constraints in
+        [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md). Ink Realm is deliberately slow,
+        shows no financial data, and never advises. Proposals that work against those
+        are unlikely to be accepted — but a proposal that argues *why* the constraint
+        should change is very welcome.
+
+        提出建议前，请先阅读 [CONTRIBUTING.zh-CN.md](../blob/main/CONTRIBUTING.zh-CN.md)
+        中的产品约束。墨界是刻意慢的、不展示金融数据的、永不建议的。与之相悖的提案
+        通常不会被接受——但论证*为什么*该约束应当改变的提案非常欢迎。
+
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: Preflight / 检查项
+      options:
+        - label: I searched existing issues and discussions / 我已搜索现有 issue 与讨论
+          required: true
+        - label: I have read the product constraints in CONTRIBUTING / 我已阅读贡献指南中的产品约束
+          required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem / 要解决的问题
+      description: What's the friction? Describe the situation, not the solution. / 描述困境本身，而非解决方案。
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution / 建议方案
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered / 考虑过的其他方案
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area / 涉及范围
+      multiple: true
+      options:
+        - Visual / rendering — 视觉与渲染
+        - Audio — 音频
+        - AI persona / dialogue — 禅师人格与对话
+        - Corpus — 语料库
+        - Backend / API — 后端接口
+        - Internationalisation — 国际化
+        - Accessibility — 无障碍
+        - Documentation — 文档
+        - Other — 其他
+
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Product-constraint check / 产品约束自查
+      description: Tick each one your proposal respects. / 请勾选你的提案所遵守的约束。
+      options:
+        - label: Does not add trading advice or market data / 不引入交易建议或行情数据
+        - label: Does not use financial terminology in user-facing text / 面向用户的文案不使用金融术语
+        - label: Does not shorten or let users skip the four-phase ritual / 不缩短或跳过四段式流程
+        - label: Works in both Chinese and English / 中英双语均可工作
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context / 补充说明
+      description: Mockups, references, prior art. / 原型图、参考资料、类似实现。

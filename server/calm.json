@@ -1,0 +1,860 @@
+{
+  "version": "1.0",
+  "product": "收盘静心 · After Bell",
+  "description": "华尔街交易员收盘心灵疗愈资源文件 — 5种交易结果 × 10组古文+音乐配置",
+  "usage": "每次用户选择某个类别时，从该类别的10组资源中随机选取1组加载",
+
+  "categories": [
+
+    {
+      "id": "bigWin",
+      "label": "大幅盈利",
+      "tabIcon": "📈",
+      "tabPnl": "+5.2%",
+      "pnlClass": "profit",
+      "theme": {
+        "bg": "#f5ede2",
+        "ink": "#3a2e1e",
+        "accent": "#c49a2a",
+        "accentLight": "#ddb94a",
+        "mist": "#bfb49e",
+        "curveOpacity": 0.30
+      },
+      "curveShape": "strong_rally_with_pullback",
+      "curveDescription": "强势上涨后尾盘回落 — 提醒盈满则亏、知止不殆",
+      "sets": [
+        {
+          "setId": "bigWin_01",
+          "title": "功遂身退",
+          "sub": "盈满则亏 · 知止不殆",
+          "text": "持而盈之不如其已揣而锐之不可长保金玉满堂莫之能守富贵而骄自遗其咎功遂身退天之道也",
+          "source": "《道德经》第九章 · 老子",
+          "music": {
+            "baseOctave": 1.0,
+            "tempo": 550,
+            "reverbMix": 0.25,
+            "droneFreqs": [130.81, 196.00],
+            "masterVol": 0.50,
+            "mood": "bright_grounding"
+          }
+        },
+        {
+          "setId": "bigWin_02",
+          "title": "满招损",
+          "sub": "谦受益 · 天道忌盈",
+          "text": "满招损谦受益时乃天道德惟善政政在养民水火金木土谷惟修正德利用厚生惟和",
+          "source": "《尚书 · 大禹谟》",
+          "music": {
+            "baseOctave": 0.8,
+            "tempo": 580,
+            "reverbMix": 0.28,
+            "droneFreqs": [130.81, 164.81],
+            "masterVol": 0.48,
+            "mood": "solemn_warm"
+          }
+        },
+        {
+          "setId": "bigWin_03",
+          "title": "知止不殆",
+          "sub": "知足不辱 · 可以长久",
+          "text": "名与身孰亲身与货孰多得与亡孰病甚爱必大费多藏必厚亡故知足不辱知止不殆可以长久",
+          "source": "《道德经》第四十四章 · 老子",
+          "music": {
+            "baseOctave": 0.7,
+            "tempo": 600,
+            "reverbMix": 0.30,
+            "droneFreqs": [110.00, 164.81],
+            "masterVol": 0.48,
+            "mood": "contemplative_bright"
+          }
+        },
+        {
+          "setId": "bigWin_04",
+          "title": "日中则昃",
+          "sub": "月盈则食 · 天地盈虚",
+          "text": "日中则昃月盈则食天地盈虚与时消息而况于人乎况于鬼神乎",
+          "source": "《周易 · 丰卦 · 彖辞》",
+          "music": {
+            "baseOctave": 0.6,
+            "tempo": 620,
+            "reverbMix": 0.32,
+            "droneFreqs": [98.00, 146.83],
+            "masterVol": 0.46,
+            "mood": "ancient_measured"
+          }
+        },
+        {
+          "setId": "bigWin_05",
+          "title": "战战兢兢",
+          "sub": "如临深渊 · 如履薄冰",
+          "text": "战战兢兢如临深渊如履薄冰而今而后吾知免夫小子",
+          "source": "《论语 · 泰伯》· 曾子",
+          "music": {
+            "baseOctave": 0.5,
+            "tempo": 640,
+            "reverbMix": 0.30,
+            "droneFreqs": [98.00, 130.81],
+            "masterVol": 0.45,
+            "mood": "reverent_careful"
+          }
+        },
+        {
+          "setId": "bigWin_06",
+          "title": "亢龙有悔",
+          "sub": "盈不可久 · 贵而无位",
+          "text": "上九亢龙有悔亢之为言也知进而不知退知存而不知亡知得而不知丧其唯圣人乎知进退存亡而不失其正者",
+          "source": "《周易 · 乾卦 · 文言》",
+          "music": {
+            "baseOctave": 0.9,
+            "tempo": 560,
+            "reverbMix": 0.26,
+            "droneFreqs": [130.81, 196.00],
+            "masterVol": 0.50,
+            "mood": "majestic_warning"
+          }
+        },
+        {
+          "setId": "bigWin_07",
+          "title": "居安思危",
+          "sub": "思则有备 · 有备无患",
+          "text": "居安思危思则有备有备无患敢以此规书之座右以为鉴戒",
+          "source": "《左传 · 襄公十一年》",
+          "music": {
+            "baseOctave": 0.7,
+            "tempo": 590,
+            "reverbMix": 0.28,
+            "droneFreqs": [110.00, 146.83],
+            "masterVol": 0.47,
+            "mood": "steady_alert"
+          }
+        },
+        {
+          "setId": "bigWin_08",
+          "title": "天道好还",
+          "sub": "无德而得 · 危之道也",
+          "text": "天道无亲常与善人祸兮福之所倚福兮祸之所伏孰知其极其无正也正复为奇善复为妖人之迷其日固久",
+          "source": "《道德经》第五十八章 · 老子",
+          "music": {
+            "baseOctave": 0.6,
+            "tempo": 610,
+            "reverbMix": 0.32,
+            "droneFreqs": [98.00, 164.81],
+            "masterVol": 0.48,
+            "mood": "philosophical_deep"
+          }
+        },
+        {
+          "setId": "bigWin_09",
+          "title": "生而不有",
+          "sub": "为而不恃 · 长而不宰",
+          "text": "生而不有为而不恃长而不宰是谓玄德万物作而弗始生而弗有为而弗恃功成而弗居夫唯弗居是以不去",
+          "source": "《道德经》第五十一章 · 老子",
+          "music": {
+            "baseOctave": 0.8,
+            "tempo": 570,
+            "reverbMix": 0.27,
+            "droneFreqs": [130.81, 196.00],
+            "masterVol": 0.49,
+            "mood": "transcendent_free"
+          }
+        },
+        {
+          "setId": "bigWin_10",
+          "title": "自胜者强",
+          "sub": "知人者智 · 自知者明",
+          "text": "知人者智自知者明胜人者有力自胜者强知足者富强行者有志不失其所者久死而不亡者寿",
+          "source": "《道德经》第三十三章 · 老子",
+          "music": {
+            "baseOctave": 0.9,
+            "tempo": 550,
+            "reverbMix": 0.25,
+            "droneFreqs": [130.81, 220.00],
+            "masterVol": 0.50,
+            "mood": "resolute_illuminating"
+          }
+        }
+      ]
+    },
+
+    {
+      "id": "smallWin",
+      "label": "小幅盈利",
+      "tabIcon": "↗",
+      "tabPnl": "+1.1%",
+      "pnlClass": "profit",
+      "theme": {
+        "bg": "#f0ede6",
+        "ink": "#2e3328",
+        "accent": "#7a9a5a",
+        "accentLight": "#9ab87a",
+        "mist": "#b5bca8",
+        "curveOpacity": 0.22
+      },
+      "curveShape": "gentle_uptrend",
+      "curveDescription": "温和稳步上行 — 知足常乐、积小胜为大胜",
+      "sets": [
+        {
+          "setId": "smallWin_01",
+          "title": "知足常乐",
+          "sub": "不盈不亏 · 心安即福",
+          "text": "知者不言言者不知塞其兑闭其门挫其锐解其纷和其光同其尘是谓玄同",
+          "source": "《道德经》第五十六章 · 老子",
+          "music": {
+            "baseOctave": 0.5,
+            "tempo": 620,
+            "reverbMix": 0.30,
+            "droneFreqs": [98.00, 146.83],
+            "masterVol": 0.50,
+            "mood": "gentle_content"
+          }
+        },
+        {
+          "setId": "smallWin_02",
+          "title": "淡泊明志",
+          "sub": "宁静致远 · 俭以养德",
+          "text": "夫君子之行静以修身俭以养德非淡泊无以明志非宁静无以致远夫学须静也才须学也",
+          "source": "《诫子书》· 诸葛亮",
+          "music": {
+            "baseOctave": 0.4,
+            "tempo": 650,
+            "reverbMix": 0.33,
+            "droneFreqs": [98.00, 130.81],
+            "masterVol": 0.48,
+            "mood": "scholarly_peaceful"
+          }
+        },
+        {
+          "setId": "smallWin_03",
+          "title": "细水长流",
+          "sub": "天下难事必作于易",
+          "text": "天下难事必作于易天下大事必作于细是以圣人终不为大故能成其大夫轻诺必寡信多易必多难",
+          "source": "《道德经》第六十三章 · 老子",
+          "music": {
+            "baseOctave": 0.5,
+            "tempo": 630,
+            "reverbMix": 0.30,
+            "droneFreqs": [110.00, 146.83],
+            "masterVol": 0.48,
+            "mood": "measured_wise"
+          }
+        },
+        {
+          "setId": "smallWin_04",
+          "title": "积善成德",
+          "sub": "不积跬步无以至千里",
+          "text": "积土成山风雨兴焉积水成渊蛟龙生焉积善成德而神明自得圣心备焉故不积跬步无以至千里不积小流无以成江海",
+          "source": "《荀子 · 劝学》",
+          "music": {
+            "baseOctave": 0.6,
+            "tempo": 600,
+            "reverbMix": 0.28,
+            "droneFreqs": [110.00, 164.81],
+            "masterVol": 0.50,
+            "mood": "building_warm"
+          }
+        },
+        {
+          "setId": "smallWin_05",
+          "title": "见素抱朴",
+          "sub": "少私寡欲 · 绝学无忧",
+          "text": "见素抱朴少私寡欲绝学无忧唯之与阿相去几何善之与恶相去若何人之所畏不可不畏",
+          "source": "《道德经》第十九/二十章 · 老子",
+          "music": {
+            "baseOctave": 0.3,
+            "tempo": 660,
+            "reverbMix": 0.35,
+            "droneFreqs": [82.41, 130.81],
+            "masterVol": 0.46,
+            "mood": "rustic_simple"
+          }
+        },
+        {
+          "setId": "smallWin_06",
+          "title": "有余以奉",
+          "sub": "天之道损有余补不足",
+          "text": "天之道其犹张弓与高者抑之下者举之有余者损之不足者补之天之道损有余而补不足",
+          "source": "《道德经》第七十七章 · 老子",
+          "music": {
+            "baseOctave": 0.5,
+            "tempo": 620,
+            "reverbMix": 0.30,
+            "droneFreqs": [98.00, 146.83],
+            "masterVol": 0.48,
+            "mood": "balanced_harmonious"
+          }
+        },
+        {
+          "setId": "smallWin_07",
+          "title": "心远地偏",
+          "sub": "采菊东篱 · 悠然忘归",
+          "text": "结庐在人境而无车马喧问君何能尔心远地自偏采菊东篱下悠然见南山山气日夕佳飞鸟相与还",
+          "source": "《饮酒 · 其五》· 陶渊明",
+          "music": {
+            "baseOctave": 0.4,
+            "tempo": 680,
+            "reverbMix": 0.38,
+            "droneFreqs": [82.41, 130.81],
+            "masterVol": 0.45,
+            "mood": "pastoral_serene"
+          }
+        },
+        {
+          "setId": "smallWin_08",
+          "title": "博学笃志",
+          "sub": "切问近思 · 仁在其中",
+          "text": "博学而笃志切问而近思仁在其中矣君子食无求饱居无求安敏于事而慎于言就有道而正焉可谓好学也已",
+          "source": "《论语 · 子张/学而》",
+          "music": {
+            "baseOctave": 0.6,
+            "tempo": 600,
+            "reverbMix": 0.28,
+            "droneFreqs": [110.00, 146.83],
+            "masterVol": 0.49,
+            "mood": "studious_grounded"
+          }
+        },
+        {
+          "setId": "smallWin_09",
+          "title": "行云流水",
+          "sub": "常行于所当行 · 常止于不可不止",
+          "text": "大略如行云流水初无定质但常行于所当行常止于不可不止文理自然姿态横生",
+          "source": "苏轼 · 《答谢民师书》",
+          "music": {
+            "baseOctave": 0.5,
+            "tempo": 610,
+            "reverbMix": 0.32,
+            "droneFreqs": [98.00, 164.81],
+            "masterVol": 0.48,
+            "mood": "flowing_natural"
+          }
+        },
+        {
+          "setId": "smallWin_10",
+          "title": "守拙归田",
+          "sub": "久在樊笼里 · 复得返自然",
+          "text": "少无适俗韵性本爱丘山误落尘网中一去三十年羁鸟恋旧林池鱼思故渊开荒南野际守拙归园田",
+          "source": "《归园田居 · 其一》· 陶渊明",
+          "music": {
+            "baseOctave": 0.4,
+            "tempo": 660,
+            "reverbMix": 0.35,
+            "droneFreqs": [82.41, 130.81],
+            "masterVol": 0.46,
+            "mood": "returning_restful"
+          }
+        }
+      ]
+    },
+
+    {
+      "id": "flat",
+      "label": "持平",
+      "tabIcon": "→",
+      "tabPnl": "0.0%",
+      "pnlClass": "flat",
+      "theme": {
+        "bg": "#edeae5",
+        "ink": "#363636",
+        "accent": "#9a9080",
+        "accentLight": "#b8ad9d",
+        "mist": "#c0bbb2",
+        "curveOpacity": 0.18
+      },
+      "curveShape": "sideways_oscillation",
+      "curveDescription": "横盘震荡围绕中轴 — 守静归真、无为而无不为",
+      "sets": [
+        {
+          "setId": "flat_01",
+          "title": "守静归真",
+          "sub": "无得无失 · 万物归根",
+          "text": "致虚极守静笃万物并作吾以观复夫物芸芸各复归其根归根曰静静曰复命复命曰常知常曰明",
+          "source": "《道德经》第十六章 · 老子",
+          "music": {
+            "baseOctave": 0.0,
+            "tempo": 720,
+            "reverbMix": 0.40,
+            "droneFreqs": [65.41, 98.00],
+            "masterVol": 0.45,
+            "mood": "still_deep"
+          }
+        },
+        {
+          "setId": "flat_02",
+          "title": "无为而治",
+          "sub": "道常无为 · 而无不为",
+          "text": "道常无为而无不为侯王若能守之万物将自化化而欲作吾将镇之以无名之朴无名之朴夫亦将不欲不欲以静天下将自定",
+          "source": "《道德经》第三十七章 · 老子",
+          "music": {
+            "baseOctave": -0.1,
+            "tempo": 740,
+            "reverbMix": 0.42,
+            "droneFreqs": [65.41, 82.41],
+            "masterVol": 0.44,
+            "mood": "effortless_vast"
+          }
+        },
+        {
+          "setId": "flat_03",
+          "title": "不动如山",
+          "sub": "其徐如林 · 侵掠如火",
+          "text": "故其疾如风其徐如林侵掠如火不动如山难知如阴动如雷震",
+          "source": "《孙子兵法 · 军争》",
+          "music": {
+            "baseOctave": 0.1,
+            "tempo": 700,
+            "reverbMix": 0.35,
+            "droneFreqs": [73.42, 98.00],
+            "masterVol": 0.46,
+            "mood": "immovable_potent"
+          }
+        },
+        {
+          "setId": "flat_04",
+          "title": "止水明鉴",
+          "sub": "人莫鉴于流水 · 而鉴于止水",
+          "text": "人莫鉴于流水而鉴于止水唯止能止众止水之为物也不杂则清莫动则平郁闭而不流亦不能清能清能静乃入天德",
+          "source": "《庄子 · 德充符》",
+          "music": {
+            "baseOctave": 0.0,
+            "tempo": 750,
+            "reverbMix": 0.45,
+            "droneFreqs": [65.41, 98.00],
+            "masterVol": 0.43,
+            "mood": "mirror_still"
+          }
+        },
+        {
+          "setId": "flat_05",
+          "title": "心如止水",
+          "sub": "至人之用心若镜",
+          "text": "至人之用心若镜不将不迎应而不藏故能胜物而不伤物来则应过去不存",
+          "source": "《庄子 · 应帝王》",
+          "music": {
+            "baseOctave": 0.0,
+            "tempo": 730,
+            "reverbMix": 0.42,
+            "droneFreqs": [65.41, 110.00],
+            "masterVol": 0.44,
+            "mood": "reflective_clear"
+          }
+        },
+        {
+          "setId": "flat_06",
+          "title": "天地有大美",
+          "sub": "而不言",
+          "text": "天地有大美而不言四时有明法而不议万物有成理而不说圣人者原天地之美而达万物之理",
+          "source": "《庄子 · 知北游》",
+          "music": {
+            "baseOctave": 0.1,
+            "tempo": 710,
+            "reverbMix": 0.38,
+            "droneFreqs": [73.42, 110.00],
+            "masterVol": 0.45,
+            "mood": "cosmic_silent"
+          }
+        },
+        {
+          "setId": "flat_07",
+          "title": "大音希声",
+          "sub": "大象无形 · 道隐无名",
+          "text": "大方无隅大器晚成大音希声大象无形道隐无名夫唯道善贷且成",
+          "source": "《道德经》第四十一章 · 老子",
+          "music": {
+            "baseOctave": -0.2,
+            "tempo": 780,
+            "reverbMix": 0.48,
+            "droneFreqs": [55.00, 82.41],
+            "masterVol": 0.42,
+            "mood": "formless_profound"
+          }
+        },
+        {
+          "setId": "flat_08",
+          "title": "静坐观心",
+          "sub": "一念不生 · 万法皆空",
+          "text": "身如菩提树心如明镜台时时勤拂拭勿使惹尘埃菩提本无树明镜亦非台本来无一物何处惹尘埃",
+          "source": "《六祖坛经》· 神秀/慧能",
+          "music": {
+            "baseOctave": -0.1,
+            "tempo": 800,
+            "reverbMix": 0.50,
+            "droneFreqs": [55.00, 98.00],
+            "masterVol": 0.42,
+            "mood": "zen_empty"
+          }
+        },
+        {
+          "setId": "flat_09",
+          "title": "安时处顺",
+          "sub": "哀乐不能入 · 古者谓之帝之悬解",
+          "text": "适来夫子时也适去夫子顺也安时而处顺哀乐不能入也古者谓是帝之悬解",
+          "source": "《庄子 · 养生主》",
+          "music": {
+            "baseOctave": 0.0,
+            "tempo": 720,
+            "reverbMix": 0.40,
+            "droneFreqs": [65.41, 98.00],
+            "masterVol": 0.44,
+            "mood": "accepting_flowing"
+          }
+        },
+        {
+          "setId": "flat_10",
+          "title": "独与天地精神往来",
+          "sub": "不谴是非 · 以与世俗处",
+          "text": "独与天地精神往来而不敖倪于万物不谴是非以与世俗处上与造物者游而下与外死生无终始者为友",
+          "source": "《庄子 · 天下》",
+          "music": {
+            "baseOctave": 0.2,
+            "tempo": 700,
+            "reverbMix": 0.38,
+            "droneFreqs": [73.42, 110.00],
+            "masterVol": 0.46,
+            "mood": "wandering_free"
+          }
+        }
+      ]
+    },
+
+    {
+      "id": "smallLoss",
+      "label": "小幅亏损",
+      "tabIcon": "↘",
+      "tabPnl": "−0.9%",
+      "pnlClass": "loss",
+      "theme": {
+        "bg": "#eaedf0",
+        "ink": "#2a2e36",
+        "accent": "#6a85a0",
+        "accentLight": "#8aa5c0",
+        "mist": "#a8b0bc",
+        "curveOpacity": 0.20
+      },
+      "curveShape": "gentle_downtrend_with_bounces",
+      "curveDescription": "缓慢下行带反弹尝试 — 曲则全、退一步海阔天空",
+      "sets": [
+        {
+          "setId": "smallLoss_01",
+          "title": "曲则全",
+          "sub": "少则得 · 枉则直",
+          "text": "曲则全枉则直洼则盈敝则新少则得多则惑是以圣人抱一为天下式",
+          "source": "《道德经》第二十二章 · 老子",
+          "music": {
+            "baseOctave": 0.0,
+            "tempo": 680,
+            "reverbMix": 0.35,
+            "droneFreqs": [73.42, 110.00],
+            "masterVol": 0.50,
+            "mood": "warm_reassuring"
+          }
+        },
+        {
+          "setId": "smallLoss_02",
+          "title": "天将降大任",
+          "sub": "苦心志劳筋骨 · 动心忍性",
+          "text": "天将降大任于是人也必先苦其心志劳其筋骨饿其体肤空乏其身行拂乱其所为所以动心忍性曾益其所不能",
+          "source": "《孟子 · 告子下》",
+          "music": {
+            "baseOctave": 0.3,
+            "tempo": 640,
+            "reverbMix": 0.30,
+            "droneFreqs": [82.41, 130.81],
+            "masterVol": 0.50,
+            "mood": "strengthening_firm"
+          }
+        },
+        {
+          "setId": "smallLoss_03",
+          "title": "否极泰来",
+          "sub": "无平不陂 · 无往不复",
+          "text": "无平不陂无往不复艰贞无咎勿恤其孚于食有福泰者通也天地交而万物通否极泰来",
+          "source": "《周易 · 泰卦/否卦》",
+          "music": {
+            "baseOctave": 0.2,
+            "tempo": 660,
+            "reverbMix": 0.33,
+            "droneFreqs": [73.42, 130.81],
+            "masterVol": 0.48,
+            "mood": "turning_hopeful"
+          }
+        },
+        {
+          "setId": "smallLoss_04",
+          "title": "过而能改",
+          "sub": "善莫大焉",
+          "text": "人谁无过过而能改善莫大焉君子之过也如日月之食焉过也人皆见之更也人皆仰之",
+          "source": "《左传/论语》",
+          "music": {
+            "baseOctave": 0.3,
+            "tempo": 650,
+            "reverbMix": 0.30,
+            "droneFreqs": [82.41, 146.83],
+            "masterVol": 0.49,
+            "mood": "honest_uplifting"
+          }
+        },
+        {
+          "setId": "smallLoss_05",
+          "title": "退而结网",
+          "sub": "临渊羡鱼 · 不如退而结网",
+          "text": "临渊羡鱼不如退而结网明者远见于未萌而知者避危于无形祸固多藏于隐微而发于人之所忽者也",
+          "source": "《汉书 · 董仲舒传》",
+          "music": {
+            "baseOctave": 0.2,
+            "tempo": 660,
+            "reverbMix": 0.32,
+            "droneFreqs": [82.41, 110.00],
+            "masterVol": 0.48,
+            "mood": "pragmatic_composed"
+          }
+        },
+        {
+          "setId": "smallLoss_06",
+          "title": "蓄德待时",
+          "sub": "潜龙勿用 · 阳在下也",
+          "text": "初九潜龙勿用何谓也龙德而隐者也不易乎世不成乎名遁世无闷不见是而无闷乐则行之忧则违之确乎其不可拔潜龙也",
+          "source": "《周易 · 乾卦 · 文言》",
+          "music": {
+            "baseOctave": 0.0,
+            "tempo": 700,
+            "reverbMix": 0.38,
+            "droneFreqs": [65.41, 110.00],
+            "masterVol": 0.47,
+            "mood": "hidden_patient"
+          }
+        },
+        {
+          "setId": "smallLoss_07",
+          "title": "大巧若拙",
+          "sub": "大辩若讷 · 躁胜寒静胜热",
+          "text": "大成若缺其用不弊大盈若冲其用不穷大直若屈大巧若拙大辩若讷躁胜寒静胜热清静为天下正",
+          "source": "《道德经》第四十五章 · 老子",
+          "music": {
+            "baseOctave": 0.1,
+            "tempo": 680,
+            "reverbMix": 0.35,
+            "droneFreqs": [73.42, 110.00],
+            "masterVol": 0.48,
+            "mood": "humble_complete"
+          }
+        },
+        {
+          "setId": "smallLoss_08",
+          "title": "吾日三省",
+          "sub": "为人谋而不忠乎",
+          "text": "吾日三省吾身为人谋而不忠乎与朋友交而不信乎传不习乎见贤思齐焉见不贤而内自省也",
+          "source": "《论语 · 学而/里仁》",
+          "music": {
+            "baseOctave": 0.3,
+            "tempo": 650,
+            "reverbMix": 0.30,
+            "droneFreqs": [82.41, 130.81],
+            "masterVol": 0.49,
+            "mood": "introspective_gentle"
+          }
+        },
+        {
+          "setId": "smallLoss_09",
+          "title": "柔弱处上",
+          "sub": "天下莫柔弱于水",
+          "text": "天下莫柔弱于水而攻坚强者莫之能胜以其无以易之弱之胜强柔之胜刚天下莫不知莫能行",
+          "source": "《道德经》第七十八章 · 老子",
+          "music": {
+            "baseOctave": 0.1,
+            "tempo": 690,
+            "reverbMix": 0.36,
+            "droneFreqs": [73.42, 110.00],
+            "masterVol": 0.48,
+            "mood": "yielding_powerful"
+          }
+        },
+        {
+          "setId": "smallLoss_10",
+          "title": "行远自迩",
+          "sub": "登高自卑 · 千里之行始于足下",
+          "text": "合抱之木生于毫末九层之台起于累土千里之行始于足下为者败之执者失之是以圣人无为故无败无执故无失",
+          "source": "《道德经》第六十四章 · 老子",
+          "music": {
+            "baseOctave": 0.2,
+            "tempo": 660,
+            "reverbMix": 0.32,
+            "droneFreqs": [82.41, 130.81],
+            "masterVol": 0.49,
+            "mood": "grounded_patient"
+          }
+        }
+      ]
+    },
+
+    {
+      "id": "bigLoss",
+      "label": "大幅亏损",
+      "tabIcon": "📉",
+      "tabPnl": "−4.7%",
+      "pnlClass": "loss",
+      "theme": {
+        "bg": "#e8e6ec",
+        "ink": "#25222e",
+        "accent": "#7a6895",
+        "accentLight": "#9a88b5",
+        "mist": "#aaa4b5",
+        "curveOpacity": 0.20
+      },
+      "curveShape": "sharp_decline_with_hope",
+      "curveDescription": "急跌→反弹失败→二次探底→末端微微回升 — 至暗时刻总会过去",
+      "sets": [
+        {
+          "setId": "bigLoss_01",
+          "title": "上善若水",
+          "sub": "水善利万物而不争 · 处众人之所恶",
+          "text": "上善若水水善利万物而不争处众人之所恶故几于道居善地心善渊与善仁言善信正善治事善能动善时夫唯不争故无尤",
+          "source": "《道德经》第八章 · 老子",
+          "music": {
+            "baseOctave": -0.5,
+            "tempo": 820,
+            "reverbMix": 0.50,
+            "droneFreqs": [55.00, 82.41],
+            "masterVol": 0.55,
+            "mood": "deep_embracing"
+          }
+        },
+        {
+          "setId": "bigLoss_02",
+          "title": "涅槃重生",
+          "sub": "凤凰浴火 · 置之死地而后生",
+          "text": "投之亡地然后存陷之死地然后生夫众陷于害然后能为胜败故兵以诈立以利动以分合为变者也",
+          "source": "《孙子兵法 · 九地》",
+          "music": {
+            "baseOctave": -0.3,
+            "tempo": 780,
+            "reverbMix": 0.45,
+            "droneFreqs": [55.00, 98.00],
+            "masterVol": 0.53,
+            "mood": "phoenix_rising"
+          }
+        },
+        {
+          "setId": "bigLoss_03",
+          "title": "塞翁失马",
+          "sub": "焉知非福 · 祸福相依",
+          "text": "近塞上之人有善术者马无故亡而入胡人皆吊之其父曰此何遽不为福乎居数月其马将胡骏马而归人皆贺之其父曰此何遽不能为祸乎故福之为祸祸之为福化不可极深不可测也",
+          "source": "《淮南子 · 人间训》",
+          "music": {
+            "baseOctave": -0.2,
+            "tempo": 760,
+            "reverbMix": 0.42,
+            "droneFreqs": [65.41, 98.00],
+            "masterVol": 0.52,
+            "mood": "philosophical_turning"
+          }
+        },
+        {
+          "setId": "bigLoss_04",
+          "title": "不怨天不尤人",
+          "sub": "下学而上达 · 知我者其天乎",
+          "text": "不怨天不尤人下学而上达知我者其天乎君子坦荡荡小人长戚戚仁者不忧知者不惑勇者不惧",
+          "source": "《论语 · 宪问/述而/子罕》",
+          "music": {
+            "baseOctave": -0.1,
+            "tempo": 740,
+            "reverbMix": 0.40,
+            "droneFreqs": [65.41, 110.00],
+            "masterVol": 0.52,
+            "mood": "dignified_strong"
+          }
+        },
+        {
+          "setId": "bigLoss_05",
+          "title": "大道之行",
+          "sub": "天下为公 · 选贤与能",
+          "text": "大道之行也天下为公选贤与能讲信修睦故人不独亲其亲不独子其子使老有所终壮有所用幼有所长矜寡孤独废疾者皆有所养",
+          "source": "《礼记 · 礼运》",
+          "music": {
+            "baseOctave": -0.1,
+            "tempo": 750,
+            "reverbMix": 0.42,
+            "droneFreqs": [65.41, 98.00],
+            "masterVol": 0.50,
+            "mood": "visionary_communal"
+          }
+        },
+        {
+          "setId": "bigLoss_06",
+          "title": "谷神不死",
+          "sub": "绵绵若存 · 用之不勤",
+          "text": "谷神不死是谓玄牝玄牝之门是谓天地根绵绵若存用之不勤天长地久天地所以能长且久者以其不自生故能长生",
+          "source": "《道德经》第六/七章 · 老子",
+          "music": {
+            "baseOctave": -0.4,
+            "tempo": 800,
+            "reverbMix": 0.48,
+            "droneFreqs": [55.00, 82.41],
+            "masterVol": 0.54,
+            "mood": "eternal_sustaining"
+          }
+        },
+        {
+          "setId": "bigLoss_07",
+          "title": "虽千万人吾往矣",
+          "sub": "自反而缩 · 浩然之气",
+          "text": "我善养吾浩然之气其为气也至大至刚以直养而无害则塞于天地之间其为气也配义与道无是馁也是集义所生者非义袭而取之也行有不慊于心则馁矣",
+          "source": "《孟子 · 公孙丑上》",
+          "music": {
+            "baseOctave": 0.0,
+            "tempo": 720,
+            "reverbMix": 0.38,
+            "droneFreqs": [73.42, 110.00],
+            "masterVol": 0.53,
+            "mood": "heroic_boundless"
+          }
+        },
+        {
+          "setId": "bigLoss_08",
+          "title": "知其不可而为之",
+          "sub": "君子固穷 · 穷且益坚",
+          "text": "岁寒然后知松柏之后凋也三军可夺帅也匹夫不可夺志也志士仁人无求生以害仁有杀身以成仁",
+          "source": "《论语 · 子罕/卫灵公》",
+          "music": {
+            "baseOctave": -0.2,
+            "tempo": 760,
+            "reverbMix": 0.42,
+            "droneFreqs": [65.41, 98.00],
+            "masterVol": 0.53,
+            "mood": "unyielding_noble"
+          }
+        },
+        {
+          "setId": "bigLoss_09",
+          "title": "抱朴含真",
+          "sub": "复归于婴儿 · 复归于无极",
+          "text": "知其雄守其雌为天下谿为天下谿常德不离复归于婴儿知其荣守其辱为天下谷为天下谷常德乃足复归于朴",
+          "source": "《道德经》第二十八章 · 老子",
+          "music": {
+            "baseOctave": -0.3,
+            "tempo": 790,
+            "reverbMix": 0.46,
+            "droneFreqs": [55.00, 82.41],
+            "masterVol": 0.54,
+            "mood": "returning_innocent"
+          }
+        },
+        {
+          "setId": "bigLoss_10",
+          "title": "逍遥无待",
+          "sub": "乘天地之正 · 御六气之辩",
+          "text": "若夫乘天地之正而御六气之辩以游无穷者彼且恶乎待哉故曰至人无己神人无功圣人无名",
+          "source": "《庄子 · 逍遥游》",
+          "music": {
+            "baseOctave": -0.4,
+            "tempo": 850,
+            "reverbMix": 0.52,
+            "droneFreqs": [49.00, 73.42],
+            "masterVol": 0.55,
+            "mood": "transcendent_liberated"
+          }
+        }
+      ]
+    }
+
+  ]
+}

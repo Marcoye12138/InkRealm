@@ -1,0 +1,75 @@
+name: Server
+
+on:
+  push:
+    branches: [main]
+    paths: ["server/**", ".github/workflows/server.yml"]
+  pull_request:
+    branches: [main]
+    paths: ["server/**", ".github/workflows/server.yml"]
+  workflow_dispatch:
+
+concurrency:
+  group: server-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    working-directory: server
+
+jobs:
+  smoke:
+    name: Boot & health check (Node ${{ matrix.node }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ["20", "22"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+          cache-dependency-path: server/package-lock.json
+
+      - name: Install
+        run: npm ci
+
+      - name: Syntax check every module
+        run: |
+          for f in $(find src -name '*.js'); do
+            node --check "$f"
+          done
+
+      # No API keys in CI — the server must boot in local-corpus mode.
+      # CI 中没有任何 API Key —— 服务必须能以本地语料库模式启动。
+      - name: Prepare environment
+        run: cp .env.example .env && sed -i 's/=.*/=/' .env
+
+      - name: Boot and probe /health
+        run: |
+          npm start &
+          SERVER_PID=$!
+          for i in $(seq 1 30); do
+            if curl -fsS http://localhost:3000/health > /tmp/health.json; then
+              echo "Server is up:"; cat /tmp/health.json; echo
+              kill $SERVER_PID
+              exit 0
+            fi
+            sleep 1
+          done
+          echo "Server failed to answer /health within 30s"
+          kill $SERVER_PID || true
+          exit 1
+
+      - name: Probe a corpus-mode response
+        run: |
+          npm start &
+          SERVER_PID=$!
+          sleep 5
+          curl -fsS -X POST http://localhost:3000/v1/zen/chat \
+            -H 'Content-Type: application/json' \
+            -d '{"message":"今天很难","pnl":-8.5}' | tee /tmp/chat.json
+          kill $SERVER_PID || true

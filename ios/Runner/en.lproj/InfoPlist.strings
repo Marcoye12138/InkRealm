@@ -1,0 +1,5 @@
+CFBundleDisplayName = "Ink Realm";
+CFBundleName = "Ink Realm";
+NSPhotoLibraryAddUsageDescription = "This app requires access to your photo library to save your generated Zen posters and calligraphic artwork for sharing and personal reflection.";
+NSPhotoLibraryUsageDescription = "This app requires access to your photo library to allow you to save and manage your digital ink creations.";
+PermissionGroupNotification = "The bell has rung. Ink Realm invites you to return to zero.";

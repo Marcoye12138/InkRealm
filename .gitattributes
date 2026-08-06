@@ -1,0 +1,36 @@
+* text=auto eol=lf
+
+*.dart      text
+*.js        text
+*.json      text
+*.yaml      text
+*.yml       text
+*.md        text
+*.kt        text
+*.swift     text
+*.gradle    text
+*.kts       text
+*.xml       text
+*.plist     text
+*.pbxproj   text merge=union
+
+*.png       binary
+*.jpg       binary
+*.ttf       binary
+*.otf       binary
+*.mp3       binary
+*.wav       binary
+*.jks       binary
+*.jar       binary
+
+gradlew     text eol=lf
+gradlew.bat text eol=crlf
+
+# 语言统计：不把平台脚手架计入项目语言
+# Linguist: exclude platform scaffolding from language stats
+android/gradlew*        linguist-vendored
+android/gradle/**       linguist-vendored
+ios/Runner.xcodeproj/** linguist-generated
+server/package-lock.json linguist-generated
+pubspec.lock            linguist-generated
+docs/screenshots/**     linguist-documentation

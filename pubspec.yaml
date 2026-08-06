@@ -1,0 +1,64 @@
+name: ink_realm
+description: "墨界 (Ink Realm) - Beyond Numbers, Finding Self."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^2.6.1
+  go_router: ^14.8.1
+  http: ^1.3.0
+  google_fonts: ^6.2.1
+  uuid: ^4.5.1
+  shared_preferences: ^2.3.4
+  flutter_animate: ^4.5.2
+  haptic_feedback: ^0.5.1+1
+  flutter_soloud: ^3.4.10
+  share_plus: ^10.1.4
+  gal: ^2.3.0
+  path_provider: ^2.1.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.3
+
+# 应用图标生成配置 — 需要自行提供 assets/images/app_icon.png (1024x1024)
+# Launcher-icon generation — supply your own assets/images/app_icon.png (1024x1024).
+# 运行 / run: dart run flutter_launcher_icons
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/app_icon.png"
+  remove_alpha_ios: true
+  adaptive_icon_background: "#1A1A1B"
+  adaptive_icon_foreground: "assets/images/app_icon.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/audio/
+    - assets/fonts/
+    - assets/data/
+  # 书法展示字体（瘦金体）因授权原因未随仓库分发。
+  # 放入 assets/fonts/ShouJin.ttf 后取消下面三行注释即可启用；
+  # 未启用时 UI 自动回退到系统字体，不影响构建与运行。
+  #
+  # The calligraphic display face is not redistributed here for licensing reasons.
+  # Drop a ShouJin.ttf into assets/fonts/ and uncomment the three lines below.
+  # Without it the UI falls back to the system font — builds and runs fine.
+  # 详见 / see: docs/ASSETS.md
+  #
+  # fonts:
+  #   - family: ShouJin
+  #     fonts:
+  #       - asset: assets/fonts/ShouJin.ttf

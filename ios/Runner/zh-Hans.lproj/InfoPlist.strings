@@ -1,0 +1,5 @@
+CFBundleDisplayName = "墨界";
+CFBundleName = "墨界";
+NSPhotoLibraryAddUsageDescription = "本应用需要访问您的相册，以便保存您生成的禅意海报和书法作品，用于分享和自我省察。";
+NSPhotoLibraryUsageDescription = "本应用需要访问相册以允许您保存和管理您的数字墨迹创作。";
+PermissionGroupNotification = "收盘钟响，墨界将邀您入界归零。";

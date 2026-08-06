@@ -1,0 +1,81 @@
+# ── Secrets / 密钥 ──────────────────────────────────────────
+.env
+.env.*
+!.env.example
+server/.env
+key.properties
+*.jks
+*.keystore
+*.p12
+*.p8
+*.mobileprovision
+*.cer
+*.certSigningRequest
+
+# ── Node ────────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+server/logs/
+
+# ── Miscellaneous ───────────────────────────────────────────
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# ── IntelliJ / Android Studio ───────────────────────────────
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# ── VS Code ─────────────────────────────────────────────────
+# 取消注释以忽略本地调试配置 / uncomment to ignore local launch configs
+#.vscode/
+
+# ── Flutter / Dart / Pub ────────────────────────────────────
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication / Obfuscation
+app.*.symbols
+app.*.map.json
+
+# ── Android ─────────────────────────────────────────────────
+/android/app/debug
+/android/app/profile
+/android/app/release
+/android/.gradle/
+/android/local.properties
+
+# ── iOS ─────────────────────────────────────────────────────
+/ios/Pods/
+/ios/.symlinks/
+/ios/Flutter/Generated.xcconfig
+/ios/Flutter/flutter_export_environment.sh
+/ios/Flutter/ephemeral/
+**/xcuserdata/
+
+# ── 未随仓库分发的媒体资源 / media not redistributed ─────────
+# 见 docs/ASSETS.md — see docs/ASSETS.md
+assets/audio/**/*.mp3
+assets/audio/**/*.wav
+assets/fonts/*.ttf
+assets/fonts/*.otf
+assets/images/*.png
+!assets/images/.gitkeep
