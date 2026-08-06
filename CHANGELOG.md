@@ -61,8 +61,10 @@ line assembled from classical text.
 
 - The client runs fully offline against its own bundled corpus when the backend is
   unreachable.
-- `DELETE /v1/user/wipe` performs an immediate, physical deletion of session state.
-- No accounts, no personal data collection, no P&L history retained.
+- `DELETE /v1/auth/wipe` performs an immediate, physical deletion of session state.
+- No accounts, and no P&L history retained. The one exception is the launch-telemetry
+  endpoint, which records the client IP — see [docs/API.md](docs/API.md) and the
+  Privacy section of the README.
 
 **Internationalisation / 国际化**
 
@@ -86,5 +88,5 @@ line assembled from classical text.
 - The MVP backend stores sessions in memory; there is no database. A restart clears
   all state.
 
-[Unreleased]: https://github.com/<YOUR-GITHUB-ORG>/<YOUR-REPO>/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/<YOUR-GITHUB-ORG>/<YOUR-REPO>/releases/tag/v1.0.0
+[Unreleased]: https://github.com/Marcoye12138/InkRealm/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/Marcoye12138/InkRealm/releases/tag/v1.0.0

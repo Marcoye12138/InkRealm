@@ -4,10 +4,11 @@ Running the Ink Realm backend in production behind nginx and pm2.
 
 在生产环境中以 nginx + pm2 运行墨界后端。
 
-> Every hostname, path, and credential below is a placeholder. Replace
-> `ink-realm-api.example.com`, `/var/www/ink-realm`, and the repository URL with your own.
+> Hostnames, paths, and credentials below are placeholders — replace
+> `ink-realm-api.example.com` and `/var/www/ink-realm` with your own.
 >
-> 下文所有域名、路径与凭据均为占位符，请替换为你自己的取值。
+> 下文的域名、路径与凭据均为占位符，请将 `ink-realm-api.example.com`
+> 与 `/var/www/ink-realm` 替换为你自己的取值。
 
 ---
 
@@ -46,7 +47,7 @@ If you are below 20, upgrade before going further — `npm start` passes
 
 ```bash
 cd /var/www
-git clone https://github.com/<YOUR-GITHUB-ORG>/<YOUR-REPO>.git ink-realm
+git clone https://github.com/Marcoye12138/InkRealm.git ink-realm
 cd /var/www/ink-realm/server
 npm ci
 ```

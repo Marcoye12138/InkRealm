@@ -1,13 +1,5 @@
 # Security Policy · 安全策略
 
-> **Maintainer note / 维护者注意**
-> Replace `<YOUR-GITHUB-ORG>/<YOUR-REPO>` and `security@example.com` below with the
-> real repository path and contact address before publishing.
-> 发布前请将下文的 `<YOUR-GITHUB-ORG>/<YOUR-REPO>` 与 `security@example.com`
-> 替换为真实仓库路径与联系邮箱。
-
----
-
 ## Supported versions
 
 | Version | Supported |
@@ -20,9 +12,9 @@
 **Please do not open a public issue for a security problem.**
 
 Preferred: use GitHub's private reporting at
-`https://github.com/<YOUR-GITHUB-ORG>/<YOUR-REPO>/security/advisories/new`.
+`https://github.com/Marcoye12138/InkRealm/security/advisories/new`.
 
-Alternative: email `security@example.com`.
+Alternative: email `marcoye138@gmail.com`.
 
 Please include:
 

@@ -62,10 +62,7 @@ representative at an online or offline event.
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
 reported to the community leaders responsible for enforcement at
-**conduct@example.com**.
-
-> **Maintainer note:** replace the address above with a real contact before publishing.
-> **维护者注意：** 发布前请将上述邮箱替换为真实联系方式。
+**marcoye138@gmail.com**.
 
 All complaints will be reviewed and investigated promptly and fairly. All
 community leaders are obligated to respect the privacy and security of the
@@ -144,8 +141,7 @@ v2.1 行为准则。核心要点：
   所有参与者都应享有免于骚扰的社区体验。
 - 请以同理心待人，尊重不同观点，坦然给出与接受建设性反馈，为自己的失误负责。
 - 禁止：性化的言语或图像、人身攻击、公开或私下的骚扰、未经许可公开他人隐私信息。
-- 违规行为可发送邮件至 **conduct@example.com** 举报（发布前请替换为真实邮箱），
-  举报人隐私将受到保护。
+- 违规行为可发送邮件至 **marcoye138@gmail.com** 举报，举报人隐私将受到保护。
 - 处理分四级：私下书面警告 → 警告并限制互动 → 临时封禁 → 永久封禁。
 
 完整条款以上文英文原文为准。
